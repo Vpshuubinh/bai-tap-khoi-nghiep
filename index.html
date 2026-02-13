@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <title>Nguyễn Hữu Bình</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+ <!--header-->
+    <div id="header">
+        <img src="img/5672631.jpg" class="banner">
+    </div>
+<!--menu-->
+<div class="menu">
+     <div class="menu-logo">
+        <a href="index.html"><img src="img/logohuubinhtm.png" alt="Logo"></a> <!--chưa fix lỗi cursor bắt sk-->
+    </div>
+    <a href="index.html">Trang chủ</a>
+    <a href="overview.html">Giới thiệu</a>
+    <div class="dropdown">
+    <span class="dropbtn">Sản phẩm</span>
+        <div class="dropdown-content">
+            <a href="https://vpshuubinhtm.vn" target="_blank">Website VPS</a>
+            <a href="product.html">danh sách sản phẩm</a>
+        </div>
+    </div>
+    <a href="blog.html">Tin tức</a>
+    <a href="contact.html">Liên hệ</a>
+</div>
+<!--slideshow-->
+    <div class="slideshow-container">
+
+        <div class="mySlides fade">
+            <div class="numbertext">1 / 3</div>
+            <img src="img/banner01.png" style="width:100%">
+            <div class="text">voucher</div>
+        </div>
+
+        <div class="mySlides fade">
+            <div class="numbertext">2 / 3</div>
+            <img src="img/backgr2.png" style="width:100%">
+            <div class="text">Đam mê lập trình web</div>
+        </div>
+
+        <div class="mySlides fade">
+            <div class="numbertext">3 / 3</div>
+            <img src="img/banner02.png" style="width:100%">
+            <div class="text">Học tập & phát triển</div>
+        </div>
+
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+
+    <br>
+
+    <div style="text-align:center">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+
+    <div class="main">
+        <div class="content">
+
+            <h2>GIỚI THIỆU</h2>
+
+            <div class="intro-wrap">
+                <div class="intro-left">
+                    <p>
+                        Tôi là Nguyễn Hữu Bình, sinh viên năm nhất ngành Công nghệ Thông tin.
+                        Tôi yêu thích lập trình web và các hệ thống máy chủ.
+                    </p>
+                    <p>
+                        Tôi có đam mê với lập trình web và các hệ thống máy chủ.
+                    </p>
+                    <img src="img/seo.png" width="100%">
+                    <div style="text-align: center;">
+                        <p>ảnh demo</p>
+                    </div>
+                </div>
+
+                <div class="intro-right">
+                    <h3>Thông tin cá nhân</h3>
+                    <p><b>Họ tên:</b> Nguyễn Hữu Bình</p>
+                    <p><b>Ngành:</b> Công nghệ Thông tin</p>
+                    <p><b>Vai trò:</b> Sinh viên</p>
+                    <p><b>Sở thích:</b> Lập trình web, VPS, Server</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+<!--footer-->
+    <div class="footer">
+        © 2026 – Nguyễn Hữu Bình by frontend
+    </div>
+<!--js-->
+<script src="script.js"></script>
+</body>
+</html>
